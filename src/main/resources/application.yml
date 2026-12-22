@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: studying-platform
+  profiles:
+    default: dev
+  jpa:
+    open-in-view: false
+    properties:
+      hibernate:
+        default_batch_fetch_size: 32
+        jdbc:
+          time_zone: UTC
