@@ -96,4 +96,7 @@ mvn spring-boot:run
 mvn -B verify
 ```
 
-Профиль `test` создает и удаляет схему во временном PostgreSQL 17 через Testcontainers. Тесты покрывают структуру схемы, CRUD и каскады, ленивую загрузку, правила записи, сдачи и оценивания, тесты с подсчетом баллов, HTTP-ответы и OpenAPI. Checkstyle запускается на стадии `verify`. GitHub Actions выполняет ту же проверку и собирает Docker-образ. Отчеты JUnit доступны в `target/surefire-reports`.
+- Профиль `test` создает и удаляет схему во временном PostgreSQL 17 через Testcontainers
+- Тесты покрывают структуру схемы, CRUD и каскады, ленивую загрузку, правила записи, сдачи и оценивания, тесты с подсчетом баллов, HTTP-ответы и OpenAPI. Checkstyle запускается на стадии `verify`
+- GitHub Actions выполняет ту же проверку и собирает Docker-образ.
+- Отчеты JUnit доступны в `target/surefire-reports`.
